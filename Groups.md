@@ -4,7 +4,7 @@ To reduce the number of merge conflicts that individual students have to deal wi
 
 Here are the groups
 
-|Group 1|Group 2|Group 3|Group 4|Group 5|Group 6|
+|[Group 1](https://github.com/SociallyCompute/SWE-F16/wiki/Group-1)|[Group 2](https://github.com/SociallyCompute/SWE-F16/wiki/Group-2)|[Group 3](https://github.com/SociallyCompute/SWE-F16/wiki/Group-3)|[Group 4](https://github.com/SociallyCompute/SWE-F16/wiki/Group-4)|[Group 5](https://github.com/SociallyCompute/SWE-F16/wiki/Group-5)|[Group 6](https://github.com/SociallyCompute/SWE-F16/wiki/Group-6)|
 |-------|-------|-------|-------|-------|-------|
 |mromerom|mrkgh6|christopheraking|mxrgz4|lxjq5d|bradleyr525|
 |kbzg4|awwilhelm|jadppf|kac2z7|btomblinson|nihr43|
