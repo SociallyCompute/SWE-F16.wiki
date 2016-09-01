@@ -12,5 +12,8 @@
 |paolovelove|
 |kewkr8|
 
+##Ideas
+* I think we should have a group leader whose job it is to merge the group branch to and from the master. We should each merge out own branches into the group branch. When the group branch is finished, the group leader can check that it works, and merge it with master, resolving any merge conflicts.
+
 ##TODO:
-* **Put TODO items here**
+* **Determine a group leader**
